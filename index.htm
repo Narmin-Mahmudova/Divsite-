@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proqramlaşdırma Kursları - Div Academy</title>
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="swiper.css">
+</head>
+<body>
+    <header class="flex fixed border-b border-gray-300 bg-white min-h-[70px] w-[100%] tracking-wide top-0 z-50">
+      <div class="px-4 py-3 w-full flex items-center">
+        <div class="flex flex-wrap items-center justify-between sm:px-10  gap-4 w-full max-w-screen-xl mx-auto">
+          <a href="javascript:void(0)" class="max-sm:hidden"><img class="w-[70px]" src="img/div.png" alt="logo" class="w-[136px]" />
+          </a>
+          <a href="javascript:void(0)" class="hidden max-sm:block"><img src="img/div.png" alt="logo" class="w-9" />
+          </a>
+
+          <div id="collapseMenu"
+            class="max-lg:hidden lg:!block max-lg:before:fixed max-lg:before:bg-black max-lg:before:opacity-50 max-lg:before:inset-0 max-lg:before:z-50">
+            <button id="toggleClose" class="lg:hidden fixed top-2 right-4 z-[100] rounded-full bg-white w-9 h-9 flex items-center justify-center border border-gray-200 cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 fill-black" viewBox="0 0 320.591 320.591">
+                <path
+                  d="M30.391 318.583a30.37 30.37 0 0 1-21.56-7.288c-11.774-11.844-11.774-30.973 0-42.817L266.643 10.665c12.246-11.459 31.462-10.822 42.921 1.424 10.362 11.074 10.966 28.095 1.414 39.875L51.647 311.295a30.366 30.366 0 0 1-21.256 7.288z"
+                  data-original="#000000"></path>
+                <path
+                  d="M287.9 318.583a30.37 30.37 0 0 1-21.257-8.806L8.83 51.963C-2.078 39.225-.595 20.055 12.143 9.146c11.369-9.736 28.136-9.736 39.504 0l259.331 257.813c12.243 11.462 12.876 30.679 1.414 42.922-.456.487-.927.958-1.414 1.414a30.368 30.368 0 0 1-23.078 7.288z"
+                  data-original="#000000"></path>
+              </svg>
+            </button>
+
+            <ul
+              class="lg:flex lg:gap-x-10 max-lg:space-y-3 max-lg:fixed max-lg:bg-white max-lg:w-1/2 max-lg:min-w-[300px] max-lg:top-0 max-lg:left-0 max-lg:p-6 max-lg:h-full max-lg:shadow-md max-lg:overflow-auto z-50">
+              <li class="mb-6 hidden max-lg:block">
+                <a href="javascript:void(0)"><img src="https://readymadeui.com/readymadeui.svg" alt="logo" class="w-36" />
+                </a>
+              </li>
+              <li class="group max-lg:border-b max-lg:border-gray-300 max-lg:py-3 relative">
+                <a href='javascript:void(0)'
+                  class="hover:text-gray-400 text-black text-[14px] font-semibold lg:hover:fill-gray-400 block">Akademiya<svg
+                    xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" class="ml-1 inline-block fill-current"
+                    viewBox="0 0 24 24">
+                    <path
+                      d="M12 16a1 1 0 0 1-.71-.29l-6-6a1 1 0 0 1 1.42-1.42l5.29 5.3 5.29-5.29a1 1 0 0 1 1.41 1.41l-6 6a1 1 0 0 1-.7.29z"
+                      data-name="16" data-original="#000000" />
+                  </svg>
+                </a>
+                <ul
+                  class="absolute shadow-lg bg-white space-y-3 lg:top-5 max-lg:top-8 -left-6 min-w-[250px] z-50 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-[700px] px-6 group-hover:pb-4 group-hover:pt-6 transition-all duration-500">
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Akademiya haqqında</a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Finland təhsil metodu</a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Missiya və vizyon</a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Vakansiyalar</a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Blog</a></li>
+                <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Blog</a></li>
+                </ul>
+              </li>
+              <li class="group max-lg:border-b max-lg:border-gray-300 max-lg:py-3 relative">
+                <a href='javascript:void(0)'
+                  class="hover:text-gray-400 text-black text-[14px] font-semibold lg:hover:fill-gray-400 block">Tədris<svg
+                    xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" class="ml-1 inline-block fill-current"
+                    viewBox="0 0 24 24">
+                    <path
+                      d="M12 16a1 1 0 0 1-.71-.29l-6-6a1 1 0 0 1 1.42-1.42l5.29 5.3 5.29-5.29a1 1 0 0 1 1.41 1.41l-6 6a1 1 0 0 1-.7.29z"
+                      data-name="16" data-original="#000000" />
+                  </svg>
+                </a>
+                <ul
+                  class="absolute shadow-lg bg-white space-y-3 lg:top-5 max-lg:top-8 -left-6 min-w-[250px] z-50 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-[700px] px-6 group-hover:pb-4 group-hover:pt-6 transition-all duration-500">
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Fullstack Proqramlaşdırma</a> </li>
+                  <li class="border-b border-gray-300 py-2">
+                    <a href='javascript:void(0)'
+                      class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Digital Marketing </a>
+                  </li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Data Science</a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">IT Project Managment </a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">IT Biznez Analitika </a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">AI Project Engineering </a></li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Kibertəhlükəsizlik  </a></li>
+                </ul>
+              </li>
+              <li class="group max-lg:border-b max-lg:border-gray-300 max-lg:py-3 relative">
+                <a href='javascript:void(0)'
+                  class="hover:text-gray-400 text-black text-[14px] font-semibold lg:hover:fill-gary-400 block">Karyera Mərkəzi<svg
+                    xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" class="ml-1 inline-block fill-current"
+                    viewBox="0 0 24 24">
+                    <path
+                      d="M12 16a1 1 0 0 1-.71-.29l-6-6a1 1 0 0 1 1.42-1.42l5.29 5.3 5.29-5.29a1 1 0 0 1 1.41 1.41l-6 6a1 1 0 0 1-.7.29z"
+                      data-name="16" data-original="#000000" />
+                  </svg>
+                </a>
+                <ul
+                  class="absolute shadow-lg bg-white space-y-3 lg:top-5 max-lg:top-8 -left-6 min-w-[250px] z-50 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-[700px] px-6 group-hover:pb-4 group-hover:pt-6 transition-all duration-500">                  <li class="border-b border-gray-300 py-2">
+                    <a href='javascript:void(0)'
+                      class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Mərkəz haqda</a>
+                  </li>
+                  <li class="border-b border-gray-300 py-2"><a href='javascript:void(0)'
+                    class="hover:text-blue-700 text-gray-600 text-[14px] font-medium block">Gələcək maaşını hesabla</a></li>
+                </ul>
+              </li>
+              <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3"><a href='javascript:void(0)'
+                class="hover:text-gray-400 text-black text-[14px] font-semibold block">Korporativ</a></li>
+              <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3"><a href='javascript:void(0)'
+                class="hover:text-gray-400 text-black text-[14px] font-semibold block">Əlaqə</a></li>
+            </ul>
+          </div>
+
+
+          <div class="hidden sm:hidden lg:flex md:flex">
+                <div class="text-white flex gap-2">
+                    <a class="rounded-[50%] w-[33px] h-[33px] border-[1px] flex items-center justify-center bg-[#696969] hover:bg-white hover:text-black" href="https://www.instagram.com/divacademy.az/">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a class="rounded-[50%] w-[33px] h-[33px] border-[1px] flex items-center justify-center bg-[#696969] hover:bg-white hover:text-black" href="https://www.tiktok.com/@div.edu.az">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                    <a class="rounded-[50%] w-[33px] h-[33px] border-[1px] flex items-center justify-center bg-[#696969] hover:bg-white hover:text-black" href="https://www.linkedin.com/school/div-academy/">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a class="rounded-[50%] w-[33px] h-[33px] border-[1px] flex items-center justify-center bg-[#696969] hover:bg-white hover:text-black" href="https://www.facebook.com/divacademy.az">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+          <div id="collapseMenu"
+            class="max-lg:hidden lg:!block max-lg:before:fixed max-lg:before:bg-black max-lg:before:opacity-50 max-lg:before:inset-0 max-lg:before:z-50">
+            <button id="toggleClose" class="lg:hidden fixed top-2 right-4 z-[100] rounded-full bg-white w-9 h-9 flex items-center justify-center border border-gray-200 cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 fill-black" viewBox="0 0 320.591 320.591">
+                <path
+                  d="M30.391 318.583a30.37 30.37 0 0 1-21.56-7.288c-11.774-11.844-11.774-30.973 0-42.817L266.643 10.665c12.246-11.459 31.462-10.822 42.921 1.424 10.362 11.074 10.966 28.095 1.414 39.875L51.647 311.295a30.366 30.366 0 0 1-21.256 7.288z"
+                  data-original="#000000"></path>
+                <path
+                  d="M287.9 318.583a30.37 30.37 0 0 1-21.257-8.806L8.83 51.963C-2.078 39.225-.595 20.055 12.143 9.146c11.369-9.736 28.136-9.736 39.504 0l259.331 257.813c12.243 11.462 12.876 30.679 1.414 42.922-.456.487-.927.958-1.414 1.414a30.368 30.368 0 0 1-23.078 7.288z"
+                  data-original="#000000"></path>
+              </svg>
+            </button>
+
+            <ul
+              class="lg:flex lg:gap-x-10 max-lg:space-y-3 max-lg:fixed max-lg:bg-white max-lg:w-1/2 max-lg:min-w-[300px] max-lg:top-0 max-lg:left-0 max-lg:p-6 max-lg:h-full max-lg:shadow-md max-lg:overflow-auto z-50">
+              <li class="mb-6 hidden max-lg:block">
+                <a href="javascript:void(0)"><img src="https://readymadeui.com/readymadeui.svg" alt="logo" class="w-36" />
+                </a>
+              </li>
+              <li class=" group max-lg:border-b max-lg:border-gray-300 max-lg:py-3 relative">
+                <a href='javascript:void(0)'
+                  class="items-center flex"><img src="img/imgi_4_az.png" alt=""><svg
+                    xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" class="ml-1 inline-block fill-current"
+                    viewBox="0 0 24 24">
+                    <path
+                      d="M12 16a1 1 0 0 1-.71-.29l-6-6a1 1 0 0 1 1.42-1.42l5.29 5.3 5.29-5.29a1 1 0 0 1 1.41 1.41l-6 6a1 1 0 0 1-.7.29z"
+                      data-name="16" data-original="#000000" />
+                  </svg>
+                </a>
+                <ul
+                  class="absolute shadow-lg bg-white space-y-3 lg:top-5 max-lg:top-8 -left-6 min-w-[250px] z-50 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-[700px] px-6 group-hover:pb-4 group-hover:pt-6 transition-all duration-500">
+                  <li class="flex items-center gap-3 py-2 cursor-pointer">
+                    <img src="img/imgi_4_az.png" class="object-cover w-6 h-4" alt="">
+                    <p>Azərbaycan</p>
+                </li>
+                <li class="flex items-center gap-3 py-2 cursor-pointer">
+                    <img src="img/imgi_5_gb.png" class="object-cover w-6 h-4" alt="">
+                    <p>English</p>
+                </li>
+                </ul>
+              </li>
+            </ul>
+            </div>
+
+          <div class="flex max-lg:ml-auto space-x-4">
+          <button class="px-[30px] py-[7px] text-sm rounded-[8px] font-medium cursor-pointer  bg-[#d1f246] transition-all">Müraciət et</button>
+
+          <button id="toggleOpen" class="lg:hidden cursor-pointer">
+            <svg class="w-7 h-7" fill="#000" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd"
+                d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </div>
+            
+        </div>
+      </div>
+    </header>
+
+
+    <main>
+        <div class="overflow-x-hidden pt-[120px]">
+            <div class="container mx-auto px-4">
+                <div class="py-5">
+                    <div class="text-center pt-5">
+                        <h1 class="font-bold text-6xl sm:text-6xl md:text-9xl lg:text-9xl ">3000+ məzun yanılmış ola bilməz.</h1>
+                        <p class="text-gray-400 text-3xl py-5">Pulsuz demo dərs ilə sına</p>
+                        <a class="inline-block font-medium bg-gray-950 hover:bg-gray-600 text-white rounded-xl py-3 px-11" href="">Sınaq dərsinə yazıl</a>
+                    </div>
+                    <div>
+                        <img src="img/banner.png" alt="Div academy">
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-4">
+                <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold">
+                    <h5 >Hansı sahəni öyrənmək</h5>
+                    <h5 class="py-4 text-gray-400">ən böyük arzundur?</h5>
+                </div>
+                <div class="max-w-7xl mx-auto pt-9 pb-12 px-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-[#fbe7dd] cursor-pointer rounded-3xl p-8 text-center min-h-[350px] flex flex-col items-center">
+                            <div class="bg-white text-sm rounded-full px-4 py-1 mb-6">
+                                <p><b>12</b> ay,həftədə <b>3</b> gün</p>
+                            </div>
+                            <img class="w-24 mb-6"  src="img/1750936075_kurslar-ikon.png" alt="">
+                            <h5 class="text-[26px] font-semibold">Fullstack Proqramlaşdırma</h5>
+                            <p class="leading-[24px] text-[14px]">HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment</p>
+                        </div>
+
+                        <div class="bg-[#f7edae] cursor-pointer rounded-3xl p-8 text-center min-h-[350px] flex flex-col items-center">
+                            <div class="bg-white text-sm rounded-full px-4 py-1 mb-6">
+                                <p><b>5</b> ay,həftədə <b>2</b> gün</p>
+                            </div>
+                            <img class="w-24 mb-6"  src="img/1750936075_kurslar-ikon.png" alt="">
+                            <h5 class="text-[26px] font-semibold">Digital Marketing </h5>
+                            <p class="leading-[24px] text-[14px]">Marketinqə giriş, Rəqəmsal marketinq, SMM, Kontent ilə işləmə, Google Ads və s.</p>
+                        </div>
+
+                        <div class="bg-[#e8daf9] cursor-pointer rounded-3xl p-8 text-center min-h-[350px] flex flex-col items-center">
+                            <div class="bg-white text-sm rounded-full px-4 py-1 mb-6">
+                                <p><b>6</b> ay,həftədə <b>3</b> gün</p>
+                            </div>
+                            <img class="w-24 mb-6" src="img/1750936075_kurslar-ikon.png" alt="">
+                            <h5 class="text-[26px] font-semibold">Data Science</h5>
+                            <p class="leading-[24px] text-[14px]">Data Science-a giriş, Python, SQL, Data analitika, Machine Learning, Süni intellekt</p>
+                        </div>
+
+                        <div class="bg-[#e4fccc] cursor-pointer rounded-3xl p-8 text-center min-h-[350px] flex flex-col items-center">
+                            <div class="bg-white text-sm rounded-full px-4 py-1 mb-6">
+                                <p><b>3</b> ay,həftədə <b>2</b> gün</p>
+                            </div>
+                            <img class="w-24 mb-6" src="img/1750936075_kurslar-ikon.png" alt="">
+                            <h5 class="text-[26px] font-semibold">IT Project Management </h5>
+                            <p class="leading-[24px] text-[14px]">Agile, Waterfall metodları, Project structures, Soft skills, Risk analysis və s.</p>
+                        </div>
+
+                        <div class="bg-[#d3e4ff] cursor-pointer rounded-3xl p-8 text-center min-h-[350px] flex flex-col items-center">
+                            <div class="bg-white text-sm rounded-full px-4 py-1 mb-6">
+                                <p><b>6</b> ay,həftədə <b>2</b> gün</p>
+                            </div>
+                            <img class="w-24 mb-6" src="img/1750936075_kurslar-ikon.png" alt="">
+                            <h5 class="text-[26px] font-semibold">IT Biznes Analitika </h5>
+                            <p class="leading-[24px] text-[14px]">Agile, Scrum, Requirements, User Stories, BPMN, Jira, SQL, Security, Soft Skills, Product Ownership</p>
+                        </div>
+
+                        <div class="bg-[#fddede] cursor-pointer rounded-3xl p-8 text-center min-h-[350px] flex flex-col items-center">
+                            <div class="bg-white text-sm rounded-full px-4 py-1 mb-6">
+                                <p><b>8</b> ay,həftədə <b>3</b> gün</p>
+                            </div>
+                            <img class="w-24 mb-6" src="img/1750936075_kurslar-ikon.png" alt="">
+                            <h5 class="text-[26px] font-semibold">AI Engineering</h5>
+                            <p class="leading-[24px] text-[14px]">Python, Machine Learning, Data, Pandas, NumPy, TensorFlow, Computer Vision, NLP, MLOps</p>
+                        </div>
+
+                        <div class="bg-[#d7e7e3] cursor-pointer rounded-3xl p-8 text-center min-h-[350px] flex flex-col items-center">
+                            <div class="bg-white text-sm rounded-full px-4 py-1 mb-6">
+                                <p><b>8</b> ay,həftədə <b>3</b> gün</p>
+                            </div>
+                            <img class="w-24 mb-6" src="img/1750936075_kurslar-ikon.png" alt="">
+                            <h5 class="text-[26px] font-semibold">Kibertəhlükəsizlik </h5>
+                            <p class="leading-[24px] text-[14px]">Network, Windows/Linux, SIEM, SOC, Threat Detection, Incident Response, Firewall və s.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-4">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-17">
+                        <h5 >Hansı müəllimlər sənə</h5>
+                        <h5 class="py-4 text-gray-400">arzuladığın təhsili verəcək?</h5>
+                    </div>
+                    <div class="swiper mySwiper overflow-visible">
+                        <div class="relative flex gap-3 right-4 pl-[280px] sm:pl-[400px] md:pl-[640px] lg:pl-[1100px]">
+                            <div class="swiper-button-prev !static absolute border flex items-center justify-center hover:bg-[#696969] hover:text-white bg-white border-[#cfcfcf] rounded-full p-3 text-black"></div>
+                            <div class="swiper-button-next !static absolute border flex items-center justify-center hover:bg-[#696969] hover:text-white bg-white border-[#cfcfcf] rounded-full p-3 text-black"></div>
+                            
+                        </div>
+                        <div class="swiper-wrapper mt-6 mb-6">
+                        <div class="swiper-slide bg-white block sm:block md:flex lg:flex gap-2">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/VahidQasim.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Vahid Qasım, MBA</h5>
+                                <p class="text-[14px] opacity-[.6]">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/EminRəsulzadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Emin Rəsulzadə</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, bir çox yerli və xarici frilans layihələrin müəllifidir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full w-full grayscale object-top object-cover rounded-2xl" src="img/TuralNamazov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Namazov</h5>
+                                <p class="text-[14px] opacity-[.6]">9 ildən çox marketinq təcrübəsinə malikdir, hazırda Azərlotoreyada Content Supervisor vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full w-full grayscale object-top object-cover rounded-2xl" src="img/TərlanMəmmədli2.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq sahəsində 7 ilə yaxın təcrübəyə malikdir, təhsil, aviasiya, bankçılıq və fintex istiqamətləri üzrə uğurlu marketinq fəaliyyətləri olub</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white  block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/EminRəsulzadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Emin Rəsulzadə</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, bir çox yerli və xarici frilans layihələrin müəllifidir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TuralNamazov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Namazov</h5>
+                                <p class="text-[14px] opacity-[.6]">9 ildən çox marketinq təcrübəsinə malikdir, hazırda Azərlotoreyada Content Supervisor vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TərlanMəmmədli2.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq sahəsində 7 ilə yaxın təcrübəyə malikdir, təhsil, aviasiya, bankçılıq və fintex istiqamətləri üzrə uğurlu marketinq fəaliyyətləri olub</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/MəhəmmədsəfiMehdiyev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Məhəmmədsəfi Mehdiyev</h5>
+                                <p class="text-[14px] opacity-[.6]">10 ildən çox PM təcrübəsinə malikdir, hazırda Rəqəmsal İnkişaf və İnnovasiyalar Agentliyində Proqram Meneceri vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TuralNamazov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Namazov</h5>
+                                <p class="text-[14px] opacity-[.6]">9 ildən çox marketinq təcrübəsinə malikdir, hazırda Azərlotoreyada Content Supervisor vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TərlanMəmmədli2.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq sahəsində 7 ilə yaxın təcrübəyə malikdir, təhsil, aviasiya, bankçılıq və fintex istiqamətləri üzrə uğurlu marketinq fəaliyyətləri olub</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/MəhəmmədsəfiMehdiyev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Məhəmmədsəfi Mehdiyev</h5>
+                                <p class="text-[14px] opacity-[.6]">10 ildən çox PM təcrübəsinə malikdir, hazırda Rəqəmsal İnkişaf və İnnovasiyalar Agentliyində Proqram Meneceri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RustəmAlizadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rüstəm Alızadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, Sinqapur və Malayziyada distant (remote) Data Scientist olaraq çalışmışdır</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TərlanMəmmədli2.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq sahəsində 7 ilə yaxın təcrübəyə malikdir, təhsil, aviasiya, bankçılıq və fintex istiqamətləri üzrə uğurlu marketinq fəaliyyətləri olub</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/MəhəmmədsəfiMehdiyev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Məhəmmədsəfi Mehdiyev</h5>
+                                <p class="text-[14px] opacity-[.6]">10 ildən çox PM təcrübəsinə malikdir, hazırda Rəqəmsal İnkişaf və İnnovasiyalar Agentliyində Proqram Meneceri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RustəmAlizadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rüstəm Alızadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, Sinqapur və Malayziyada distant (remote) Data Scientist olaraq çalışmışdır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RəsulZaidov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rəsul Zaidov</h5>
+                                <p class="text-[14px] opacity-[.6]">10 illik reklam təcrübəsinə malikdir, kreativ, kopiraytinq, kontent və kommunikasiya mütəxəssisidir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/MəhəmmədsəfiMehdiyev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Məhəmmədsəfi Mehdiyev</h5>
+                                <p class="text-[14px] opacity-[.6]">10 ildən çox PM təcrübəsinə malikdir, hazırda Rəqəmsal İnkişaf və İnnovasiyalar Agentliyində Proqram Meneceri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RustəmAlizadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rüstəm Alızadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, Sinqapur və Malayziyada distant (remote) Data Scientist olaraq çalışmışdır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RəsulZaidov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rəsul Zaidov</h5>
+                                <p class="text-[14px] opacity-[.6]">10 illik reklam təcrübəsinə malikdir, kreativ, kopiraytinq, kontent və kommunikasiya mütəxəssisidir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TuralRustəmli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Rüstəmli</h5>
+                                <p class="text-[14px] opacity-[.6]">7 ildən çox marketinq təcrübəsinə malikdir, 2 kitabın müəllifidir, hazırda Bank Respublika-da rəqəmsal marketinq rəhbəri vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RustəmAlizadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rüstəm Alızadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, Sinqapur və Malayziyada distant (remote) Data Scientist olaraq çalışmışdır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RəsulZaidov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rəsul Zaidov</h5>
+                                <p class="text-[14px] opacity-[.6]">10 illik reklam təcrübəsinə malikdir, kreativ, kopiraytinq, kontent və kommunikasiya mütəxəssisidir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full  grayscale w-full object-top object-cover rounded-2xl" src="img/TuralRustəmli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Rüstəmli</h5>
+                                <p class="text-[14px] opacity-[.6]">7 ildən çox marketinq təcrübəsinə malikdir, 2 kitabın müəllifidir, hazırda Bank Respublika-da rəqəmsal marketinq rəhbəri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full  grayscale w-full object-top object-cover rounded-2xl" src="img/HəsənZeynalov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Həsən Zeynalov</h5>
+                                <p class="text-[14px] opacity-[.6]">Böyük Britaniyada distant (remote) Data Scientist olaraq çalışmış, hazırda Kapital Bank-da Data Scientist olaraq çalışır</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RəsulZaidov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rəsul Zaidov</h5>
+                                <p class="text-[14px] opacity-[.6]">10 illik reklam təcrübəsinə malikdir, kreativ, kopiraytinq, kontent və kommunikasiya mütəxəssisidir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TuralRustəmli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Rüstəmli</h5>
+                                <p class="text-[14px] opacity-[.6]">7 ildən çox marketinq təcrübəsinə malikdir, 2 kitabın müəllifidir, hazırda Bank Respublika-da rəqəmsal marketinq rəhbəri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HəsənZeynalov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Həsən Zeynalov</h5>
+                                <p class="text-[14px] opacity-[.6]">Böyük Britaniyada distant (remote) Data Scientist olaraq çalışmış, hazırda Kapital Bank-da Data Scientist olaraq çalışır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/AnarƏhmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Anar Əhmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Strasburqda Researcher kimi fəaliyyət göstərmiş, hazırda PAŞA Sığortada Data Science mütəxəssisi olaraq çalışır</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TuralRustəmli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Rüstəmli</h5>
+                                <p class="text-[14px] opacity-[.6]">7 ildən çox marketinq təcrübəsinə malikdir, 2 kitabın müəllifidir, hazırda Bank Respublika-da rəqəmsal marketinq rəhbəri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HəsənZeynalov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Həsən Zeynalov</h5>
+                                <p class="text-[14px] opacity-[.6]">Böyük Britaniyada distant (remote) Data Scientist olaraq çalışmış, hazırda Kapital Bank-da Data Scientist olaraq çalışır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/AnarƏhmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Anar Əhmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Strasburqda Researcher kimi fəaliyyət göstərmiş, hazırda PAŞA Sığortada Data Science mütəxəssisi olaraq çalışır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HuseynMəmmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hüseyn Məmmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Data manipulyasiyası, vizuallaşdırılması və statistik təhlil üzrə mütəxəssisdir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HəsənZeynalov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Həsən Zeynalov</h5>
+                                <p class="text-[14px] opacity-[.6]">Böyük Britaniyada distant (remote) Data Scientist olaraq çalışmış, hazırda Kapital Bank-da Data Scientist olaraq çalışır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/AnarƏhmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Anar Əhmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Strasburqda Researcher kimi fəaliyyət göstərmiş, hazırda PAŞA Sığortada Data Science mütəxəssisi olaraq çalışır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HuseynMəmmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hüseyn Məmmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Data manipulyasiyası, vizuallaşdırılması və statistik təhlil üzrə mütəxəssisdir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TərlanMəmmədli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq üzrə 5 ildən çox təcrübəyə malikdir, yerli və qlobal brendlərlə çalışmışdır, hazırda McCann Baku-da Creative Lead vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/AnarƏhmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Anar Əhmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Strasburqda Researcher kimi fəaliyyət göstərmiş, hazırda PAŞA Sığortada Data Science mütəxəssisi olaraq çalışır</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HuseynMəmmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hüseyn Məmmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Data manipulyasiyası, vizuallaşdırılması və statistik təhlil üzrə mütəxəssisdir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TərlanMəmmədli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq üzrə 5 ildən çox təcrübəyə malikdir, yerli və qlobal brendlərlə çalışmışdır, hazırda McCann Baku-da Creative Lead vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/ElgunAbdurrahmanov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Elgün Abdurrahmanov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif reklam agentliklərində təcrübəyə malikdir, hazırda Yelo Bank-da Senior Copywriter vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HuseynMəmmədov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hüseyn Məmmədov</h5>
+                                <p class="text-[14px] opacity-[.6]">Data manipulyasiyası, vizuallaşdırılması və statistik təhlil üzrə mütəxəssisdir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TərlanMəmmədli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq üzrə 5 ildən çox təcrübəyə malikdir, yerli və qlobal brendlərlə çalışmışdır, hazırda McCann Baku-da Creative Lead vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/ElgunAbdurrahmanov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Elgün Abdurrahmanov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif reklam agentliklərində təcrübəyə malikdir, hazırda Yelo Bank-da Senior Copywriter vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TogrulXələfi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Togrul Xələfi</h5>
+                                <p class="text-[14px] opacity-[.6]">Facebook və Google Ads kampaniyaları üzrə mütəxəssisdir, hazırda ABB-də Senior Digital Marketing Specialist vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TərlanMəmmədli.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tərlan Məmmədli</h5>
+                                <p class="text-[14px] opacity-[.6]">Marketinq üzrə 5 ildən çox təcrübəyə malikdir, yerli və qlobal brendlərlə çalışmışdır, hazırda McCann Baku-da Creative Lead vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/ElgunAbdurrahmanov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Elgün Abdurrahmanov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif reklam agentliklərində təcrübəyə malikdir, hazırda Yelo Bank-da Senior Copywriter vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TogrulXələfi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Togrul Xələfi</h5>
+                                <p class="text-[14px] opacity-[.6]">Facebook və Google Ads kampaniyaları üzrə mütəxəssisdir, hazırda ABB-də Senior Digital Marketing Specialist vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/KənanNəsibov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Kənan Nəsibov</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik rəqəmsal marketinq mütəxəssisidir, hazırda CodeON reklam agentliyinin rəhbəri vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale grayscale w-full object-top object-cover rounded-2xl" src="img/ElgunAbdurrahmanov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Elgün Abdurrahmanov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif reklam agentliklərində təcrübəyə malikdir, hazırda Yelo Bank-da Senior Copywriter vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TogrulXələfi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Togrul Xələfi</h5>
+                                <p class="text-[14px] opacity-[.6]">Facebook və Google Ads kampaniyaları üzrə mütəxəssisdir, hazırda ABB-də Senior Digital Marketing Specialist vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/KənanNəsibov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Kənan Nəsibov</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik rəqəmsal marketinq mütəxəssisidir, hazırda CodeON reklam agentliyinin rəhbəri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RovsənƏkbərov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rövşən Əkbərov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif layihələrin idarə olunmasında mütəxəssisdir, hazırda ABB-də Agile Coach vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TogrulXələfi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Togrul Xələfi</h5>
+                                <p class="text-[14px] opacity-[.6]">Facebook və Google Ads kampaniyaları üzrə mütəxəssisdir, hazırda ABB-də Senior Digital Marketing Specialist vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/KənanNəsibov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Kənan Nəsibov</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik rəqəmsal marketinq mütəxəssisidir, hazırda CodeON reklam agentliyinin rəhbəri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RovsənƏkbərov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rövşən Əkbərov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif layihələrin idarə olunmasında mütəxəssisdir, hazırda ABB-də Agile Coach vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/CeyhunAbdullayev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Ceyhun Abdullayev</h5>
+                                <p class="text-[14px] opacity-[.6]">8 ildən çox təcrübəyə malikdir, hazırda GuavaPay-də Technical Product Owner vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/KənanNəsibov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Kənan Nəsibov</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik rəqəmsal marketinq mütəxəssisidir, hazırda CodeON reklam agentliyinin rəhbəri vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RovsənƏkbərov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rövşən Əkbərov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif layihələrin idarə olunmasında mütəxəssisdir, hazırda ABB-də Agile Coach vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/CeyhunAbdullayev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Ceyhun Abdullayev</h5>
+                                <p class="text-[14px] opacity-[.6]">8 ildən çox təcrübəyə malikdir, hazırda GuavaPay-də Technical Product Owner vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HamedNoroozi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hamed Noroozi</h5>
+                                <p class="text-[14px] opacity-[.6]">3 illik IT təcrübəsinə malikdir, hazırda PAŞA Sığortada satışın avtomatlaşdırılması üzrə Product Owner vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/RovsənƏkbərov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Rövşən Əkbərov</h5>
+                                <p class="text-[14px] opacity-[.6]">Müxtəlif layihələrin idarə olunmasında mütəxəssisdir, hazırda ABB-də Agile Coach vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/CeyhunAbdullayev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Ceyhun Abdullayev</h5>
+                                <p class="text-[14px] opacity-[.6]">8 ildən çox təcrübəyə malikdir, hazırda GuavaPay-də Technical Product Owner vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HamedNoroozi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hamed Noroozi</h5>
+                                <p class="text-[14px] opacity-[.6]">3 illik IT təcrübəsinə malikdir, hazırda PAŞA Sığortada satışın avtomatlaşdırılması üzrə Product Owner vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/PərvinPasazadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Pərvin Paşazadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malikdir, hazırda PAŞA Bank-da Frontend Engineer vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/CeyhunAbdullayev.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Ceyhun Abdullayev</h5>
+                                <p class="text-[14px] opacity-[.6]">8 ildən çox təcrübəyə malikdir, hazırda GuavaPay-də Technical Product Owner vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HamedNoroozi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hamed Noroozi</h5>
+                                <p class="text-[14px] opacity-[.6]">3 illik IT təcrübəsinə malikdir, hazırda PAŞA Sığortada satışın avtomatlaşdırılması üzrə Product Owner vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/PərvinPasazadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Pərvin Paşazadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malikdir, hazırda PAŞA Bank-da Frontend Engineer vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/VahidQasim.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Vahid Qasım, MBA</h5>
+                                <p class="text-[14px] opacity-[.6]">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/HamedNoroozi.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Hamed Noroozi</h5>
+                                <p class="text-[14px] opacity-[.6]">3 illik IT təcrübəsinə malikdir, hazırda PAŞA Sığortada satışın avtomatlaşdırılması üzrə Product Owner vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/PərvinPasazadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Pərvin Paşazadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malikdir, hazırda PAŞA Bank-da Frontend Engineer vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/VahidQasim.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Vahid Qasım, MBA</h5>
+                                <p class="text-[14px] opacity-[.6]">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/EminRəsulzadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Emin Rəsulzadə</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, bir çox yerli və xarici frilans layihələrin müəllifidir</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide gap-2 bg-white block sm:block md:flex lg:flex">
+                            <div class="w-[285px] h-[500px]">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/PərvinPasazadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Pərvin Paşazadə </h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malikdir, hazırda PAŞA Bank-da Frontend Engineer vəzifəsindədir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/VahidQasim.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Vahid Qasım, MBA</h5>
+                                <p class="text-[14px] opacity-[.6]">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                    <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/EminRəsulzadə.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Emin Rəsulzadə</h5>
+                                <p class="text-[14px] opacity-[.6]">5 ildən çox təcrübəyə malik, bir çox yerli və xarici frilans layihələrin müəllifidir</p>
+                            </div>
+                            <div class="w-[285px] h-[500px] hidden sm:hidden md:inline lg:inline">
+                                <div class="h-[300px]">
+                                <img class="h-full grayscale w-full object-top object-cover rounded-2xl" src="img/TuralNamazov.png" alt="">
+                                </div>
+                                <h5 class="text-[20px] font-semibold my-[12px]">Tural Namazov</h5>
+                                <p class="text-[14px] opacity-[.6]">9 ildən çox marketinq təcrübəsinə malikdir, hazırda Azərlotoreyada Content Supervisor vəzifəsindədir</p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class=" w-full h-[600px]">
+                <img class="object-cover h-[600px] w-full" src="img/01.jpeg" alt="">
+            </div>
+            <div class="container mx-auto px-4">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-8">
+                        <h5 >Tələbələr bizim haqda</h5>
+                        <h5 class="py-3 text-gray-400">nə düşünür?</h5>
+                    </div>
+                    <div class="block sm:block md:flex lg:flex gap-3 pb-9">
+                        <div class="mb-3"><img class="rounded-2xl" src="img/s1.png" alt=""></div>
+                        <div class="mb-3"><img class="rounded-2xl" src="img/s2.png" alt=""></div>
+                        <div class="mb-3"><img class="rounded-2xl" src="img/s3.png" alt=""></div>
+                        <div class="mb-3"><img class="rounded-2xl" src="img/s4.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#f5f5f5]">
+                <div class="container mx-auto px-4">
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-17">
+                        <h5 >Minlərlə uğurlu tələbənin </h5>
+                        <h5 class="py-4 text-gray-400">bizi seçmə səbəbləri nə idi?</h5>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_38_div6.png" alt="">
+                                <h6 class="font-semibold text-[17px]">24/7 açıq mərkəz</h6>
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_39_div5.png" alt="">
+                                <h6 class="font-semibold text-[17px]">Finland təhsil metodu</h6>
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_40_div7.png" alt="">
+                                <h6 class="font-semibold text-[17px]">Karyera mərkəzi</h6>
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_41_div1.png" alt="">
+                                <h6 class="font-semibold text-[17px]">Hər dərs praktiki məşgələ</h6>
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_34_div4.png" alt="">
+                                <h6 class="font-semibold text-[17px]">Mentor dəstəyi </h6>
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_35_div3.png" alt="">
+                                <h6 class="font-semibold text-[17px]">İntershiplərə qəbul </h6>
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_36_div8.png" alt="">
+                                <h6 class="font-semibold text-[17px]">Bootcamp dəstəyi </h6>
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px]" src="img/imgi_37_div2.png" alt="">
+                                <h6 class="font-semibold text-[17px]">Dərəcəli diplom </h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#f5f5f5]">
+                <div class="container mx-auto px-4">
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-17">
+                        <h5 >Məzunlar </h5>
+                        <h5 class="py-4 text-gray-400">hara getdi?</h5>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pb-9">
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/14.jpeg" alt="">
+                                <h6 class="font-semibold text-[16px] m-2">Ziya Mirzəyev</h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/soliton.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/13.jpeg" alt="">
+                                <h6 class="font-semibold text-[16px] m-2">Vüqar Abdurrahmanov</h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/greenpay.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/16.jpeg" alt="">
+                                <h6 class="font-semibold text-[16px] m-2">Xəyyam Əlizadə</h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/cybernet.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/1.jpeg" alt="">
+                                <h6 class="font-semibold text-[16px] m-2">Nihat İsmayılzadə</h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/kontakt.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/2.jpeg" alt="">
+                                <h6 class="m-2 font-semibold text-[16px]">Gülər Məmmədova</h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/veyseloglu.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/3.jpeg" alt="">
+                                <h6 class="font-semibold m-2 text-[16px]">İntiqam Bəşirov </h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/aztelekom.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/4.jpeg" alt="">
+                                <h6 class="font-semibold m-2 text-[16px]">İlahiyyə Sərdarlı</h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/bazarstore.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/5.jpeg" alt="">
+                                <h6 class="font-semibold m-2 text-[16px]">Şükür İbadov </h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/kapitalbank.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/6.jpeg" alt="">
+                                <h6 class="font-semibold m-2 text-[16px]">Orxan Qədirli </h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/kontakt.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/7.jpeg" alt="">
+                                <h6 class="font-semibold m-2 text-[16px]">Püstə Sadıqova </h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/abv.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/9.jpeg" alt="">
+                                <h6 class="font-semibold m-2 text-[16px]">Aysel İskəndərova </h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/kapitalbank.png" alt="">
+                            </div>
+                            <div class="bg-white rounded-3xl p-8 text-center min-h-[280px] flex flex-col items-center">
+                                <img class="w-[140px] h-[140px] rounded-2xl object-cover object-top" src="img/10.jpeg" alt="">
+                                <h6 class="font-semibold m-2 text-[16px]">Qüdrət Qüdrətli</h6>
+                                <img class="w-auto h-[45px] border-[1px] rounded-[13px] p-[8px] border-[#efefef]" src="img/unibank.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-4">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-17">
+                        <h5 >Partnyor</h5>
+                        <h5 class="py-4 text-gray-400">və tərəfdaşlarımız</h5>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-4 pb-9">
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/ada.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px]  flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/kontakt.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/dma.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center  min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/sabahhub.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/idda.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/kapitalbank.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/rinn.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/tehsil-assosiasiyasi.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/abb.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/hesabaz.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/ulduzum.png" alt="">
+                        </div>
+                        <div class="bg-[#f5f6fa] hover:bg-gray-300 rounded-3xl p-8 text-center min-h-[120px] flex flex-col items-center">
+                            <img class="w-full object-contain h-[80px]" src="img/unibank.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-4">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-10 md:py-17">
+                        <h5 >Dərəcəli diplom</h5>
+                        <h5 class="py-4 text-gray-400">və sertifikat.</h5>
+                    </div>
+                    <div class="bg-[#f5f6fa] rounded-4xl py-8 md:py-12 lg:py-[50px] px-8 md:px-12 lg:px-[100px] gap-10 flex flex-col lg:flex-row">
+                        <div class="w-full md:w-[40%] flex justify-center">
+                            <img class="h-56 md:h-[300px] object-contain" src="img/diplom2.png" alt="">
+                        </div>
+                        <div class="w-full md:w-[60%]">
+                            <h4 class="text-2xl md:text-[36px] font-semibold mb-[30px]">Çəkdiyin əziyyət hədər olmasın</h4>
+                            <p class="text-[15px] text-[#212529] opacity-[.8] mb-[40px]">Təhsilə həvəsi olan ilə daha çox həvəsi olanı fərqləndirmək üçün ədalətli dərəcələndirmə metodu tətbiq etmişik.Davamiyyət, aylıq testlərdən aldığın nəticələr və final layihədə qazandığın bal ilə yekun bal ortaya çıxır və nəticənə uyğun dərəcə ilə diploma sahib olursan.</p>
+                            <button class="text-white bg-[#5f5f5f] rounded-[12px] py-[16px] px-[51px] font-semibold hover:bg-[#212529]">Pulsuz sınaq dərsinə yazıl</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-4">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-12">
+                        <h5 >Tədrisin sonuna qədər öyrənə bilməsən</h5>
+                        <h5 class="py-4 text-gray-400">tamamilə ödənişsiz şərtlərlə yenidən təhsil al.</h5>
+                    </div>
+                    <div class="text-[25px] pb-9">
+                        <p class="py-[15px]">Hər kəsin öyrənmə sürəti eyni deyil. Biz bunu başa düşür və öyrənənədək sənin yanındayıq! </p>
+                        <p class="py-[15px]">Finland təhsil modelinin əsas sütunlarından birini individual qavrama məntiqi və müvafiq həllyönümlü yanaşma təşkil edir. Akademiyada finland metodunun digər prinsipləri kimi, məhz bu xüsusiyyət də tətbiq edilir.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-4">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-12">
+                        <h5 >Hansı məkanda</h5>
+                        <h5 class="py-4 text-gray-400">təhsil alacaqsan?</h5>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 pb-9">
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/1.jpg" alt="">    
+                        </div>
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/5.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/6.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/7.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/0.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/2.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/10.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-xl w-full h-[300px] object-cover" src="img/4.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-4">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-12">
+                        <h5 >Daha yaxşı dünya üçün </h5>
+                        <h5 class="py-4 text-gray-400">sosial məsuliyyət layihələrimiz.</h5>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20 rounded-2xl">
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px] overflow-hidden bg-[url('img/x1.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">70 nəfər şəhid ailəsi və həssas əhali üzvünə pulsuz təhsil verdik</p>
+                                </div>
+                            </div>
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px]  overflow-hidden bg-[url('img/x2.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">Bölgələrdə gənclər üçün ödənişsiz Microsoft Office dərsləri keçdik</p>
+                                </div>
+                            </div>
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px]  overflow-hidden bg-[url('img/x3.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">Fiziki məhdudiyyətli şəxsləri ödənişsiz təhsillə təmin etdik</p>
+                                </div>
+                            </div>
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px]  overflow-hidden bg-[url('img/x4.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">Rəqəmsal dünyada xanımların gücünü ortaya qoyduq</p>
+                                </div>
+                            </div>
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px]  overflow-hidden bg-[url('img/x5.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">İstifadə olunmayan geyimləri ehtiyac sahiblərinə çatdırdıq</p>
+                                </div>
+                            </div>
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px]  overflow-hidden bg-[url('img/x6.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">Sahibsiz pişiklərin yemlənməsini həyata keçirdik</p>
+                                </div>
+                            </div>
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px]  overflow-hidden bg-[url('img/x7.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">Daha yaşıl dünya üçün 50 ağac əkdik</p>
+                                </div>
+                            </div>
+                            <div class="relative cursor-pointer h-[300px] rounded-[30px]  overflow-hidden bg-[url('img/x8.jpg')] bg-cover bg-center"> 
+                                <div class="relative z-10 text-white h-full flex flex-col justify-between p-[16px]">
+                                    <h3 class="text-[13px] font-semibold rounded-2xl mb-auto bg-[#00000033] w-fit px-3">SOSİAL LAYİHƏLƏR</h3>
+                                    <p class="text-[18px] font-semibold mt-2">40 nəfər həssas əhali qrupu üzvünə ödənişsiz təhsil verdik</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-4  bg-black">
+                <div class="py-10 md:py-[70px]">
+                    <div class="bg-white rounded-3xl flex flex-col lg:flex-row py-8 px-6  md:px-10 lg:px-[80px] gap-10">
+                        <div class="w-full lg:w-[50%]">
+                            <div class="flex mb-[40px] gap-1 items-center">
+                                <h2 class="font-bold text-[40px] leading-[58px]">Gələcək maaşını hesabla</h2>
+                                <img class="w-[46px] h-[46px]" src="img/emoji.png" alt="">
+                            </div>
+                            <div>
+                                <select class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none ">
+                                    <option class="bg-[#d1f246] px-4 py-3">-- Sahəni seç --</option>
+                                    <option>Fullstack Proqramlaşdırma</option>
+                                    <option>Backend proqramlaşdırma(PHP,Java,Python,NodeJS)</option>
+                                    <option>Digital Marketing(SMM)</option>
+                                </select>
+                            </div>
+                            <h3 class="mb-[6px] mt-[10px] font-semibold text-[20px]">Necə öyrənəcəksən?</h3>
+                            <div>
+                                <form class="flex gap-4 items-center" action="/action_page.php">
+                                    <input type="radio" class="bg-gray-300" checked name="fav_language">
+                                    <label>Div Academy-də</label><br>
+                                    <input type="radio" class="bg-gray-300" id="css" name="fav_language" value="CSS">
+                                    <label>Özüm</label><br>
+                                    <input type="radio" class="bg-gray-300" id="javascript" name="fav_language" value="JavaScript">
+                                    <label>Digər kurslarda</label><br><br>
+                                </form> 
+                            </div>
+                            <div class="border-[1px] rounded-[8px] mt-[20px] p-[16px]">
+                                <h3 class="block mb-2 text-[#878787] text-[14px]">Gündə neçə saat məşğul olacaqsan?</h3>
+                                <div>
+                                    <div class="flex justify-between">
+                                        <p>0</p>
+                                        <p class="">saat</p>
+                                    </div>
+                                    <input type="range" min="0" max="10" value="0" class="w-full accent-lime-500" />
+                                </div>
+                            </div>
+                            <h3 class="mb-[6px] mt-[10px] font-semibold text-[20px]">İngilis dili biliyin</h3>
+                            <div>
+                                <form class="flex gap-4 items-center" action="/action_page.php">
+                                    <input type="radio" class="bg-gray-300" checked name="fav_language">
+                                    <label>Zəif</label><br>
+                                    <input type="radio" class="bg-gray-300" id="css" name="fav_language" value="CSS">
+                                    <label>Orta</label><br>
+                                    <input type="radio" class="bg-gray-300" id="javascript" name="fav_language" value="JavaScript">
+                                    <label>Əla</label><br><br>
+                                </form> 
+                            </div>
+                            <div class="border-[1px] rounded-[8px] mt-[20px] p-[16px]">
+                                <h3 class="block mb-2 text-[#878787] text-[14px]">Sahə üzrə iş təcrübən</h3>
+                                <div>
+                                    <div class="flex justify-between">
+                                        <p>0</p>
+                                        <p class="">il</p>
+                                    </div>
+                                    <input type="range" min="0" max="10" value="0" class="w-full accent-lime-500" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full p-3 sm:p-6 md:p-[60px] lg:p-[72px] lg:w-[50%]">
+                            <div class="flex gap-1 mb-[10px] items-center">
+                                <h5 class="text-[#323232] text-[18px] font-semibold">Ortalama maaşın</h5>
+                                <img class="w-[24px] h-[24px]" src="img/rocket.png" alt="">
+                            </div>
+                            <i class="fa-solid fa-manat-sign text-[64px] mb-[35px]"></i>
+                            <hr/>
+                            <div>
+                                <p class="text-[#737373] text-[14px] mt-[25px]">İnvestisiyanın geri dönüş müddəti</p>
+                                <p class="text-[24px] leading-[29px]"><b>ay</b></p>
+                                <p class="text-[#737373] text-[14px] mt-[25px]">Gələcək vəzifən</p>
+                                <p class="text-[#737373] text-[14px] mt-[25px]">Xarici şirkətlərdən iş təklifi alma ehtimalın</p>
+                                <p class="text-[24px] leading-[29px]"><b>%</b></p>
+                            </div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-4  bg-[#f5f6fa]">
+                <div>
+                    <div class="text-4xl sm:text-4xl md:text-6xl lg:text-6xl font-bold py-12">
+                        <h5 >Bizə tövsiyyə   </h5>
+                        <h5 class="py-4 text-gray-400">edirlər:</h5>
+                    </div>
+                    <div class="block sm:block md:flex lg:flex gap-8 pb-12">
+                        <div class="w-[100%] sm:w-[100%] md:w-[300px] lg:w-[300px] pb-4">
+                            <img class="w-[100%] sm:w-[100%] md:w-[300px] lg:w-[300px] h-[253px] object-top object-cover rounded-t-3xl" src="img/jafar.jpeg" alt="">
+                            <div class="px-[35px] py-[30px] bg-white rounded-b-3xl">
+                                <h3 class="text-[1.25rem] font-semibold mb-[12px]">Jafar Najaf</h3>
+                                <p class="mb-[16px] opacity-[.3] text-[14px]">Growth hacker, Chapple.ai startapının təsisçisi</p>
+                                <p>Bu sahədə karyera qurmaq istəyənlər üçün dəyərli seçim olduğunu düşünürəm və öz yaxınlarıma da tövsiyə edirəm.</p>
+                            </div>
+                        </div>
+                        <div class="w-[100%] sm:w-[100%] md:w-[300px] lg:w-[300px] pb-4">
+                            <img class="w-[100%] sm:w-[100%] md:w-[300px] lg:w-[300px] h-[253px] rounded-t-3xl object-cover" src="img/seymur.jpeg" alt="">
+                            <div class="px-[35px] py-[30px] bg-white rounded-b-3xl">
+                                <h3 class="text-[1.25rem] font-semibold mb-[12px]">Seymur Rasulov</h3>
+                                <p class="mb-[16px] opacity-[.3] text-[14px]">Whelp startapının təsisçisi</p>
+                                <p>Tanıdığım, etibar etdiyim və öz yaxınlarıma da tövsiyə etdiyim IT sektorunda qabacıq akademiyalardan biridir.</p>
+                            </div>
+                        </div>
+                        <div class="w-[100%] sm:w-[100%] md:w-[300px] lg:w-[300px] pb-4">
+                            <img class="w-[100%] sm:w-[100%] md:w-[300px] lg:w-[300px] h-[253px] object-cove rounded-t-3xl" src="img/togrul.jpeg" alt="">
+                            <div class="px-[35px] py-[30px] bg-white rounded-b-3xl">
+                                <h3 class="text-[1.25rem] font-semibold mb-[12px]">Toğrul Ələkbər</h3>
+                                <p class="mb-[16px] opacity-[.3] text-[14px]">Karyera məsləhətçisi, kouç</p>
+                                <p>Div Academy vizyonunu və yanaşmasını təqdir etdiyim, keyfiyyətinə güvəndiyim bir məkandır.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+            
+            <div class="container mx-auto px-4  bg-[#d1f246]">
+                <div class="py-10 md:py-[70px]">
+                    <div class="bg-white rounded-3xl flex flex-col lg:flex-row py-8 px-6  md:px-10 lg:px-[80px] gap-10">
+                        <div class="w-full lg:w-[50%]">
+                            <div class="flex gap-2 items-center">
+                                <img class="w-[34px]" src="img/imgi_106_hihand.png" alt="">
+                                <h2 class="text-2xl md:text-[32px] font-semibold">Sənə yardımçı olmaq</h2>
+                            </div>
+                            <h2 class="text-2xl md:text-[32px] pb-7 font-semibold">üçün burdayıq</h2>
+                            <p class="opacity-[.4] mb-[3rem]">Akademiya və tədris proqramları haqqında daha ətraflı məlumat üçün qeydiyyatdan keç</p>
+                            <img class="w-[100px] h-[100px] rounded-[50%]" src="img/aysel2.png" alt="">
+                            <h6 class="text-[15px] pt-[10px]">Məryəm Xəlilzadə</h6>
+                            <p class="text-[14px] opacity-[.4]">İnnovativ təhsil üzrə kosultant</p>
+                        </div>
+                        <div class="w-full lg:w-[50%]">
+                            <div class="flex gap-2 items-center">
+                                <img class="w-[34px]" src="img/imgi_108_qol.png" alt="">
+                                <h2 class="text-2xl md:text-[32px] font-semibold">İlk addımı at,</h2>
+                            </div>
+                            <h2 class="text-2xl md:text-[32px] pb-7 font-semibold">ödənişsiz sınaq dərsinə yazıl </h2>
+                            <div class="space-y-3 ">
+                                <input class="w-full p-[18px] border-gray-400 border-[1px] rounded-[10px] placeholder-gray-500 bg-[#f7f7f5]" type="text" placeholder="Ad soyadınız:">
+                                <input class="w-full p-[18px] border-gray-400 border-[1px] rounded-[10px] placeholder-gray-500 bg-[#f7f7f5]" type="text" placeholder="Əlaqə nömrəniz:">
+                                <select class="w-full p-[18px] border text-gary-500 border-gray-400 bg-[#f7f7f5] placeholder-gray-500 rounded-[10px] px-4 py-4 focus:outline-none ">
+                                    <option class="text-gary-500 px-4 py-3">Tədrisi seçin:</option>
+                                    <option class="text-gray-500">Fullstack Proqramlaşdırma</option>
+                                    <option class="text-gray-500">Digital Marketing(SMM)</option>
+                                    <option class="text-gray-500">Data Science</option>
+                                    <option class="text-gray-500">IT Project Managment</option>
+                                    <option class="text-gray-500">IT Biznes Analitika</option>
+                                    <option class="text-gray-500">AI Engineering</option>
+                                    <option class="text-gray-500">Kibertəhlükəsizlik/option>
+                                </select>
+                            </div>
+                            <button class="w-full bg-[#5f5f5f] hover:bg-black p-[14px] mt-[20px] font-semibold text-white rounded-[10px] cursor-pointer">Müraciət et</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container mx-auto px-4  bg-[#3a3a3a]">
+            <div class="py-[72px]">
+                <div class="mb-[40px]">
+                    <img class="w-[170px]" src="img/imgi_109_teqaud-proqrami.png" alt="">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-[13px] text-[#83848d] flex items-end">
+                        <div class="block">
+                            <p>Copyright © 2025 Div Academy</p>
+                            <p>Proqramlaşdırma kursları </p>
+                        </div>
+                    </div>
+                    <div>
+                        <ul class="text-[#d4d4d4] font-semibold">
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Akademiya haqqında</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Finland təhsil metodu</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Missiya və vizyon</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Vakansiyalar</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Sosial məsuliyyət</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Blog</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Korporativ əməkdaşlıq</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Əlaqə</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="text-[#d4d4d4]">
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Fullstack Proqramlaşdırma</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Digital Marketing</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Data Science</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">IT Project Management</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">IT Biznez Analitika</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">AI Engineering</li>
+                            <li class="cursor-pointer leading-[24px] hover:text-gray-400 mb-[16px]">Kibertəhlükəsizlik</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="text-white flex gap-4">
+                            <a class="rounded-[50%] w-[40px] h-[40px] border-[1px] flex items-center justify-center hover:bg-black" href="https://www.facebook.com/divacademy.az">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a class="rounded-[50%] w-[40px] h-[40px] border-[1px] flex items-center justify-center hover:bg-black" href="https://www.instagram.com/divacademy.az/">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a class="rounded-[50%] w-[40px] h-[40px] border-[1px] flex items-center justify-center hover:bg-black" href="https://www.tiktok.com/@div.edu.az">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </a>
+                            <a class="rounded-[50%] w-[40px] h-[40px] border-[1px] flex items-center justify-center hover:bg-black" href="https://www.youtube.com/@divacademy">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                            <a class="rounded-[50%] w-[40px] h-[40px] border-[1px] flex items-center justify-center hover:bg-black" href="https://www.linkedin.com/school/div-academy/">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                        <p class="text-white hover:text-gray-400 mt-[16px] mb-[16px]">Telefon: + (994) 70 256 96 00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="swiper.js"></script>
+
+</body>
+</html>
